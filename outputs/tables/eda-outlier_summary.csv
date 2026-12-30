@@ -1,0 +1,4 @@
+,feature,lower_bound,upper_bound,outlier_count,outlier_percentage
+1,annual_Income_in_k,-13.25,132.75,2,1.0
+0,age,-1.625,79.375,0,0.0
+2,spending_score_1_to_100,-22.625,130.375,0,0.0
