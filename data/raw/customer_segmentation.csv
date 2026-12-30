@@ -1,4 +1,4 @@
-customer_id,gender,age,annual_Income_k$,spending_score_1_to_100
+customer_id,gender,age,annual_Income_in_k,spending_score_1_to_100
 1,Male,19,15,39
 2,Male,21,15,81
 3,Female,20,16,6
